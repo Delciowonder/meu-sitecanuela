@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<form>
+ <label for="email">E-mail:</label>
+ <input type="email" id="email" required>
+ <span class="erro"></span>
+
+ <label for="senha">Senha:</label>
+ <input type="password" id="senha" required>
+ <span class="erro"></span>
+
+ <button type="submit">Entrar</button>
+</form>
+
+CSS:
+.erro {
+ color: red;
+ font-size: 12px;
+ display: none;
+}
+
+input:invalid {
+ border: 1px solid red;
+}
+
+input:invalid + .erro {
+ display: block;
+}
+
+input:invalid + .erro::before {
+ content: "* Campo obrigatório";
+}
+</html>
